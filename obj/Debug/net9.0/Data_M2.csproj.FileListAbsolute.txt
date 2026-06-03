@@ -12,3 +12,4 @@ c:\Users\ginag\Downloads\LP4SampleApps (1)\Data_M2\Starter\obj\Debug\net9.0\refi
 c:\Users\ginag\Downloads\LP4SampleApps (1)\Data_M2\Starter\obj\Debug\net9.0\Data_M2.pdb
 c:\Users\ginag\Downloads\LP4SampleApps (1)\Data_M2\Starter\obj\Debug\net9.0\Data_M2.genruntimeconfig.cache
 c:\Users\ginag\Downloads\LP4SampleApps (1)\Data_M2\Starter\obj\Debug\net9.0\ref\Data_M2.dll
+c:\Users\ginag\Downloads\LP4SampleApps (1)\Data_M2\Starter\obj\Debug\net9.0\Data_M2.sourcelink.json
